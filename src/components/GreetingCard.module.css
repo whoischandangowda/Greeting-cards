@@ -1,0 +1,53 @@
+.card {
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.emoji {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.message {
+  margin: 4px 0 0;
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+.cta {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #4f46e5; /* indigo */
+  color: white;
+}
+
+.cta:hover {
+  filter: brightness(1.05);
+}
+
+.dark {
+  background: #111827;       /* gray-900 */
+  color: #f9fafb;            /* gray-50 */
+  border-color: #374151;     /* gray-700 */
+}
